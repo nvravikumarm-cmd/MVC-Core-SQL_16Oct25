@@ -1,0 +1,43 @@
+﻿@model Employee.Web.Models.LoginModel
+@{
+    ViewData["Title"] = "Employee Login";
+    Layout = "~/Views/Shared/_LayoutCore.cshtml";
+}
+<h2>Login</h2>
+<form id="loginForm" asp-action="Login" method="post">
+    <div>
+        <label asp-for="Email"></label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div>
+        <label asp-for="Password"></label>
+        <input asp-for="Password" class="form-control" type="password" />
+        <span asp-validation-for="Password" class="text-danger"></span>
+    </div>
+    <div>
+        <label>Captcha:</label>
+        <img src="/Captcha/Generate" />
+        <input asp-for="CaptchaCode" class="form-control" />
+        <span asp-validation-for="CaptchaCode" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Login</button>
+</form>
+
+<script>
+    $(function() {
+        $("#loginForm").validate();
+    });
+</script>
+@if (ViewBag.Message != null)
+{
+    <script>
+        showToast("Success", "@ViewBag.Message");
+    </script>
+}
+@if (ViewBag.Error != null)
+{
+    <script>
+        showToast("Error", "@ViewBag.Error");
+    </script>
+}

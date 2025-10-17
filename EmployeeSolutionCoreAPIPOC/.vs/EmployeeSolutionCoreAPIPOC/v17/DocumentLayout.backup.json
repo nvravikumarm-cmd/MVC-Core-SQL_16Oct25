@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAEF0012-FB21-4D26-8C42-36064C0594CB}|EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncoreapipoc\\employeesolutioncorepocapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAEF0012-FB21-4D26-8C42-36064C0594CB}|EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj|solutionrelative:employeesolutioncorepocapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CF3435-C1BC-41A1-A227-76458192FCE7}|Employee.Model\\Employee.Model.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncoreapipoc\\employee.model\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CF3435-C1BC-41A1-A227-76458192FCE7}|Employee.Model\\Employee.Model.csproj|solutionrelative:employee.model\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAEF0012-FB21-4D26-8C42-36064C0594CB}|EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncoreapipoc\\employeesolutioncorepocapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EAEF0012-FB21-4D26-8C42-36064C0594CB}|EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj|solutionrelative:employeesolutioncorepocapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAEF0012-FB21-4D26-8C42-36064C0594CB}|EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncoreapipoc\\employeesolutioncorepocapi\\employeesolutioncorepocapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EAEF0012-FB21-4D26-8C42-36064C0594CB}|EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj|solutionrelative:employeesolutioncorepocapi\\employeesolutioncorepocapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CF3435-C1BC-41A1-A227-76458192FCE7}|Employee.Model\\Employee.Model.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncoreapipoc\\employee.model\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CF3435-C1BC-41A1-A227-76458192FCE7}|Employee.Model\\Employee.Model.csproj|solutionrelative:employee.model\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAEF0012-FB21-4D26-8C42-36064C0594CB}|EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncoreapipoc\\employeesolutioncorepocapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAEF0012-FB21-4D26-8C42-36064C0594CB}|EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj|solutionrelative:employeesolutioncorepocapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\EmployeeSolutionCorePOCAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeSolutionCorePOCAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\EmployeeSolutionCorePOCAPI\\appsettings.json",
+              "RelativeToolTip": "EmployeeSolutionCorePOCAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T03:38:55.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\EmployeeSolutionCorePOCAPI\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeSolutionCorePOCAPI\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\EmployeeSolutionCorePOCAPI\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeSolutionCorePOCAPI\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwC4AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T03:36:47.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeSolutionCorePOCAPI",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj",
+              "RelativeDocumentMoniker": "EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj",
+              "RelativeToolTip": "EmployeeSolutionCorePOCAPI\\EmployeeSolutionCorePOCAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-17T03:35:16.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\Employee.Model\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "Employee.Model\\EmployeeDto.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\Employee.Model\\EmployeeDto.cs",
+              "RelativeToolTip": "Employee.Model\\EmployeeDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T03:34:46.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\Employee.Model\\Class1.cs",
+              "RelativeDocumentMoniker": "Employee.Model\\Class1.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\Employee.Model\\Class1.cs",
+              "RelativeToolTip": "Employee.Model\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T03:33:58.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\EmployeeSolutionCorePOCAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "EmployeeSolutionCorePOCAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCoreAPIPOC\\EmployeeSolutionCorePOCAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "EmployeeSolutionCorePOCAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T03:29:52.469Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

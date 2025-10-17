@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\login\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\login\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\shared\\_emplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\shared\\_emplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|solutionrelative:employee.service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.service\\controllers\\employeewebapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|solutionrelative:employee.service\\controllers\\employeewebapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{431B305D-F7B9-4DB1-A193-76A714C71DD2}|Employee.Models\\Employee.Models.csproj|C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\employee.models\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{431B305D-F7B9-4DB1-A193-76A714C71DD2}|Employee.Models\\Employee.Models.csproj|solutionrelative:employee.models\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.service\\employee.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|solutionrelative:employee.service\\employee.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\shared\\_layoutcore.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\shared\\_layoutcore.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\models\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\models\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.web\\employee.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{90A83462-F6BC-44A7-8718-547177849F9A}|Employee.Web\\Employee.Web.csproj|solutionrelative:employee.web\\employee.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.service\\employee.service.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|solutionrelative:employee.service\\employee.service.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|solutionrelative:employee.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|c:\\users\\dell\\source\\repos\\employeesolutioncorepoc\\employee.service\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCCF4AA-9CA9-4579-A1AA-EA301F25D303}|Employee.Service\\Employee.Service.csproj|solutionrelative:employee.service\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_EmpLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Shared\\_EmpLayout.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Shared\\_EmpLayout.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Shared\\_EmpLayout.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Shared\\_EmpLayout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwC4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T03:57:28.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Employee.Web\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Employee.Web\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:37:32.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Employee\\Register.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Employee\\Register.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Employee\\Register.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Employee\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:44:03.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Models\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "Employee.Models\\EmployeeDto.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Models\\EmployeeDto.cs",
+              "RelativeToolTip": "Employee.Models\\EmployeeDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:22:56.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\appsettings.json",
+              "RelativeDocumentMoniker": "Employee.Service\\appsettings.json",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\appsettings.json",
+              "RelativeToolTip": "Employee.Service\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T00:25:37.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:10:39.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:28:41.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Welcome.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Login\\Welcome.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Login\\Welcome.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Login\\Welcome.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Login\\Welcome.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:47:21.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Login\\Login.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:42:50.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:26:21.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Employee.Web\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Employee.Web\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:35:37.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeWebApiController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\Controllers\\EmployeeWebApiController.cs",
+              "RelativeDocumentMoniker": "Employee.Service\\Controllers\\EmployeeWebApiController.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\Controllers\\EmployeeWebApiController.cs",
+              "RelativeToolTip": "Employee.Service\\Controllers\\EmployeeWebApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:18:56.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Employee.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\Employee.Service.csproj",
+              "RelativeDocumentMoniker": "Employee.Service\\Employee.Service.csproj",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\Employee.Service.csproj",
+              "RelativeToolTip": "Employee.Service\\Employee.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-17T00:28:55.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "Employee.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\appsettings.json",
+              "RelativeToolTip": "Employee.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T03:14:29.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Employee.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Employee.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:32:28.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Employee.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Program.cs",
+              "RelativeToolTip": "Employee.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T02:51:05.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_LayoutCore.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Shared\\_LayoutCore.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Shared\\_LayoutCore.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Shared\\_LayoutCore.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Shared\\_LayoutCore.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:17:33.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:30:36.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:21:18.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:22:11.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Employee.Web\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Employee.Web\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T02:29:27.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmployeeModel.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Models\\EmployeeModel.cs",
+              "RelativeDocumentMoniker": "Employee.Web\\Models\\EmployeeModel.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Models\\EmployeeModel.cs",
+              "RelativeToolTip": "Employee.Web\\Models\\EmployeeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:40:26.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Employee.Web",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Employee.Web.csproj",
+              "RelativeDocumentMoniker": "Employee.Web\\Employee.Web.csproj",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Web\\Employee.Web.csproj",
+              "RelativeToolTip": "Employee.Web\\Employee.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-17T01:38:09.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Employee.Service.http",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\Employee.Service.http",
+              "RelativeDocumentMoniker": "Employee.Service\\Employee.Service.http",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\Employee.Service.http",
+              "RelativeToolTip": "Employee.Service\\Employee.Service.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-17T00:32:55.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Employee.Service\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\WeatherForecast.cs",
+              "RelativeToolTip": "Employee.Service\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:32:42.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\Program.cs",
+              "RelativeDocumentMoniker": "Employee.Service\\Program.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\EmployeeSolutionCorePOC\\Employee.Service\\Program.cs",
+              "RelativeToolTip": "Employee.Service\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:32:40.241Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
